@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Play 5 exciting AE games - Tic Tac Toe, Guess The Number, Rock Paper Scissors, Memory Game, and Snake Game. Free browser games with no downloads required.">
+    <title>🎮 Game AE | Play Free Browser Games</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🎮</span>
+                <span class="logo-text">Game<span class="accent">AE</span></span>
+            </a>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon sun">☀️</span>
+                    <span class="theme-icon moon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">🕹️ Free Browser Games</div>
+            <h1 class="hero-title">
+                Play. Compete.<br>
+                <span class="gradient-text">Have Fun.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Dive into 5 exciting AE games — no downloads, no sign-ups. 
+                Just pure fun right in your browser.
+            </p>
+            <a href="#games" class="hero-cta">
+                <span>Explore Games</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M7 17l9.2-9.2M17 17V7H7"/>
+                </svg>
+            </a>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-cards">
+                <div class="float-card fc-1">🎯</div>
+                <div class="float-card fc-2">🐍</div>
+                <div class="float-card fc-3">🧠</div>
+                <div class="float-card fc-4">✊</div>
+                <div class="float-card fc-5">❌⭕</div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Games Section -->
+    <section class="games-section" id="games">
+        <div class="section-header">
+            <h2 class="section-title">Our Games</h2>
+            <p class="section-subtitle">Choose your favorite and start playing instantly</p>
+        </div>
+        <div class="games-grid">
+            <!-- Tic Tac Toe -->
+            <article class="game-card" id="card-tictactoe">
+                <div class="card-glow"></div>
+                <div class="card-icon">❌⭕</div>
+                <div class="card-content">
+                    <h3 class="card-title">Tic Tac Toe</h3>
+                    <p class="card-desc">Classic strategy game. Outsmart your opponent and get three in a row to win!</p>
+                    <div class="card-tags">
+                        <span class="tag">2 Players</span>
+                        <span class="tag">Strategy</span>
+                    </div>
+                </div>
+                <a href="tictactoe/index.html" class="card-btn" id="play-tictactoe">
+                    <span>Play Now</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </article>
+
+            <!-- Guess The Number -->
+            <article class="game-card" id="card-guessnumber">
+                <div class="card-glow"></div>
+                <div class="card-icon">🎯</div>
+                <div class="card-content">
+                    <h3 class="card-title">Guess The Number</h3>
+                    <p class="card-desc">Test your intuition! Guess the secret number with clever hints guiding your way.</p>
+                    <div class="card-tags">
+                        <span class="tag">Solo</span>
+                        <span class="tag">Puzzle</span>
+                    </div>
+                </div>
+                <a href="guessnumber/index.html" class="card-btn" id="play-guessnumber">
+                    <span>Play Now</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </article>
+
+            <!-- Rock Paper Scissors -->
+            <article class="game-card" id="card-rps">
+                <div class="card-glow"></div>
+                <div class="card-icon">✊✋✌️</div>
+                <div class="card-content">
+                    <h3 class="card-title">Rock Paper Scissors</h3>
+                    <p class="card-desc">The ultimate showdown! Challenge the computer in this timeless battle of wits.</p>
+                    <div class="card-tags">
+                        <span class="tag">vs CPU</span>
+                        <span class="tag">Quick Play</span>
+                    </div>
+                </div>
+                <a href="rps/index.html" class="card-btn" id="play-rps">
+                    <span>Play Now</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </article>
+
+            <!-- Memory Game -->
+            <article class="game-card" id="card-memory">
+                <div class="card-glow"></div>
+                <div class="card-icon">🧠</div>
+                <div class="card-content">
+                    <h3 class="card-title">Memory Game</h3>
+                    <p class="card-desc">Train your brain! Match all pairs of cards with the fewest moves possible.</p>
+                    <div class="card-tags">
+                        <span class="tag">Solo</span>
+                        <span class="tag">Brain Training</span>
+                    </div>
+                </div>
+                <a href="memory/index.html" class="card-btn" id="play-memory">
+                    <span>Play Now</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </article>
+
+            <!-- Snake Game -->
+            <article class="game-card" id="card-snake">
+                <div class="card-glow"></div>
+                <div class="card-icon">🐍</div>
+                <div class="card-content">
+                    <h3 class="card-title">Snake Game</h3>
+                    <p class="card-desc">Guide the snake, eat food, and grow longer. Don't hit the walls or yourself!</p>
+                    <div class="card-tags">
+                        <span class="tag">Solo</span>
+                        <span class="tag">AE</span>
+                    </div>
+                </div>
+                <a href="snake/index.html" class="card-btn" id="play-snake">
+                    <span>Play Now</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Game<span class="accent">AE</span>. Built with ❤️ for fun.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
